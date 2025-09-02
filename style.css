@@ -1,0 +1,76 @@
+html body{
+    width: 100%;
+    height: 100%;
+}
+
+body{
+    background-image: url(imagens/5-2-space-png-pic.png);
+    background-size: cover;
+}
+header .logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+        img{
+            height: 100px;
+        }
+}
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: yellow;
+    display: flex;
+}
+
+ul li{
+    float:inline-start;
+}
+
+ul li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul li a:hover{
+    background-color: brown;
+}
+.h1Centralizar{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: large;
+    color: yellow;
+    font-size: 30px;
+}
+
+.paragrafo p {
+    display: flex;
+    padding: 0 120px 0 120px;
+    text-align: justify;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+    color: yellow;
+}
+
+hr{
+    color: yellow;
+}
+footer figure{
+    display: flex;
+    justify-content: left;
+    align-items:center;
+    img{
+         height: 25px;
+    }
+}
+
+img:hover{
+    transform: scale(1.1);
+    transition: 0.3s;}
